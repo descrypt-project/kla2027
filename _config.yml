@@ -18,7 +18,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Your awesome title
+title: KLA 2027
 email: your-email@example.com
 description: >- # this means to ignore newlines until "baseurl:"
   Write an awesome description for your new site here. You can edit this
@@ -29,9 +29,40 @@ repository: 'descrypt-project/kla2027'
 
 
 # Build settings
-theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+remote_theme: 'mmistakes/minimal-mistakes'
+
+
+minimal_mistakes_skin: "default" # "default", "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
+
+
+include: ["_pages"]
+
+footer:
+  since: "2026"
+  links:
+    - label: "DESCRYPT Project Website"
+      icon: "fa-solid fa-arrow-up-right-from-square"
+      url: 'https://descrypt.org/'
+
+atom_feed:
+  path                   : # blank (default) uses feed.xml
+  hide                   : true #, false (default)
+
+logo: "/assets/images/mini.png"
+
+defaults:
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      classes: wide
+      author_profile: false
 
 # Exclude from processing.
 # The following items will not be processed, by default.

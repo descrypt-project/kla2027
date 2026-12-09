@@ -1,0 +1,23 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+
+$footer-background-color: #1d265d;
+$background-color: #f9f9f9;
+
+.page__footer {
+  color: #fff !important;
+}
+
+.masthead, .masthead *{
+	background-color: #1d265d !important;
+	  color: #fff !important;
+}
+
+
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
