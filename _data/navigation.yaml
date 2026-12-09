@@ -3,5 +3,5 @@ main:
     url: '/about'
   - title: "Task & Data"
     url: '/task'
-  - title: Timeline
+  - title: "Timeline & Rules"
     url: 'timeline'

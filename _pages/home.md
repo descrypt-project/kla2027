@@ -23,10 +23,10 @@ feature_row:
     btn_label: "More details and samples"
   - image_path: #/assets/images/mm-responsive-feature.png
     alt: #"fully responsive"
-    title: "Timeline"
+    title: "Timeline & Rules"
     excerpt: "Upcoming: **January 15, 2027** - Release of training and validation data."
     url: "/timeline"
-    btn_label: "Full timeline"
+    btn_label: "Full timeline and rules"
 ---
 
 {% include feature_row %}
