@@ -8,6 +8,8 @@ header:
 
 ## Timeline
 
+Deadlines are given as end of day, anywhere on Earth (UTC-12). 
+
 - **December 13, 2026**: Launch of competition website.
 - **January 15, 2027**: Release of training and validation data.
 - **March 3, 2027**: Test data available.

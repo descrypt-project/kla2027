@@ -20,6 +20,8 @@ This competition will provide a benchmark for methods that detect the components
 
 This competition is organised by the DESCRYPT project. For more details about the project, please see: [https://descrypt.org/](https://descrypt.org/)
 
+If you have any questions or concerns, please reach out to [raphaela.heil@ling.su.se](mailto:raphaela.heil@ling.su.se). 
+
 ## Organising Committee
 
 - Raphaela Heil, Stockholm University (Sweden)

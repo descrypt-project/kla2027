@@ -35,7 +35,7 @@ The competition will evaluate methods for segmenting and classifying various reg
 
 ## Evaluation
 
-The evaluation will be carried out at image level. Polygon mean average precision (mAP), summarised over intersection-over-union thresholds from 0.5 to 0.95, with a step size of 0.05, is used as primary metric. Besides this, precision, recall and F1-score (all calculated at IoU=0.5) will be computed. 
+Polygon mean average precision (mAP) is used as primary metric. It is computed over the whole test set, with intersection-over-union thresholds from 0.5 to 0.95, with a step size of 0.05. Besides this, precision, recall and F1-score (all calculated at IoU=0.5) will be computed. 
 
 Submitted methods are compared both at a class-aggregated level via the macro-average, and with respect to their individual class-level performance. 
 
