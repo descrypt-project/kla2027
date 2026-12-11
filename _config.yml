@@ -18,12 +18,12 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: CiKLA 2027
+title: KLA 2027
 email: your-email@example.com
 description: >- # this means to ignore newlines until "baseurl:"
   ICDAR 2027 Competition on Document Layout Analysis for Historical Cipher Keys
-baseurl: '/cikla2027'      # place folder name if the site is served in a subfolder
-repository: 'descrypt-project/cikla2027'
+baseurl: '/kla2027'      # place folder name if the site is served in a subfolder
+repository: 'descrypt-project/kla2027'
 
 
 # Build settings
